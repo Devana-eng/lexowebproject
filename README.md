@@ -1,2 +1,2 @@
-# lexowebproject
+# lexoproject
 E-commerce webpage
