@@ -1,0 +1,1302 @@
+<!DOCTYPE html>
+<html>
+<head>   
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+<title>bootstrap</title>
+</head>
+<style>
+    .luxo-btn{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:8px 20px;
+    font-size:14px;
+    font-weight:600;
+    border-radius:0;
+}
+
+.luxo-btn:hover{
+    background:#1d4ed8;
+    color:white;
+}
+</style>
+<body>
+<div class="collapse" id="navbarToggleExternalContent">
+  <div class="bg-dark p-4">
+    <h5 class="text-white h4">Collapsed content</h5>
+    <span class="text-muted">Toggleable via the navbar brand.</span>
+
+  </div>
+</div>
+
+<nav class="navbar navbar-dark bg-dark px-3">
+
+    <button class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarToggleExternalContent">
+
+        <span class="navbar-toggler-icon" ></span>
+    </button>
+
+    <h3 class="text-white m-0">LUXE</h3>
+
+    <a href="#" class="text-white fs-4">
+        <i class="bi bi-cart3"></i>
+    </a>
+
+</nav>
+</nav>
+<nav class="navbar fixed-bottom navbar-light bg-dark border-top py-0">
+
+    <div class="container-fluid d-flex justify-content-around text-center">
+
+        <a href="#" class="text-decoration-none text-dark">
+
+            <svg xmlns="http://www.w3.org/2000/svg"
+                 width="14"
+                 height="24"
+                
+                 fill="white"
+                 class="bi bi-house"
+                 viewBox="0 0 16 16">
+                <path d="M8.707 1.5a1 1 0 0 0-1.414 0L.646 8.146a.5.5 0 0 0 .708.708L2 8.207V13.5A1.5 1.5 0 0 0 3.5 15h9a.5.5 0 0 0 .5-.5V7.207l5-5z"/>
+            </svg>
+
+            <div style="color:white; font-size:12px;">Home</div>
+
+        </a>
+
+        <a href="#" class="text-decoration-none text-dark">
+            🛍️
+            <div style="color:white; font-size:12px;">Shop</div>
+        </a>
+
+        <a href="#" class="text-decoration-none text-dark">
+            🛒
+            <div style="color:white; font-size:12px;">Cart</div>
+        </a>
+
+        <a href="#" class="text-decoration-none text-dark">
+            👤
+            <div style="color:white; font-size:12px;">Profile</div>
+        </a>
+
+    </div>
+
+</nav>
+<div id="home" class="card border-0 text-white">
+<div class="card border-0 text-white">
+
+    <img src="girl-long-coat-red-dress-lw-1366x768.jpg"
+         class="card-img"
+         style="height:90vh; object-fit:cover;"
+         alt="Fashion">
+
+    <div class="card-img-overlay d-flex flex-column justify-content-end p-5">
+
+        <small class="text-uppercase fw-bold" style="font-size:1.5rem;">
+            Limited Edition
+        </small>
+
+        <h1 class="fw-bold" style="font-size:1rem;">
+            Elevated Essentials for<br> the Modern Wardrobe
+        </h1>
+        <a href="#" class="btn luxo-btn">
+    Shop Collection
+</a>
+</div>
+</div>
+
+
+
+</div>
+<div  id="Categories"class="container py-5">
+
+    <h2 class=" ms-1" style="font-size:15px;">
+        Categories
+    </h2>
+    <button class="btn luxo-btn ms-auto mb-4 d-block" style="font-size:7px;margin-top:-19px;">
+    View All
+</button>
+
+    <div class="d-flex g-4">
+
+        <div class="card"
+     style="width:15rem; cursor:pointer;"
+     data-bs-toggle="modal"
+     data-bs-target="#apparelModal">
+
+    <img src="OIP.webp"
+         class="card-img-top"
+         style="height:250px; object-fit:cover;">
+
+    <div class="card-body">
+
+        <p class="card-text text-center">
+            Apparel
+        </p>
+
+    </div>
+
+</div>
+
+        <div class="card"
+     style="width:15rem; cursor:pointer;"
+     data-bs-toggle="modal"
+     data-bs-target="#fashionModal">
+
+    <img src="https://wallpapercave.com/wp/wp1853720.jpg"
+         class="card-img-top"
+         style="height:250px; object-fit:cover;">
+
+    <div class="card-body">
+
+        <p class="card-text text-center">
+            Accessories
+        </p>
+
+    </div>
+
+</div>
+
+        <div class="card"
+     style="width:15rem; cursor:pointer;"
+     data-bs-toggle="modal"
+     data-bs-target="#shoesModal">
+
+    <img src="https://static.vecteezy.com/system/resources/thumbnails/046/323/598/small_2x/pair-of-colorful-sports-shoes-for-active-lifestyle-png.png"
+         class="card-img-top"
+         style="height:250px; object-fit:cover;">
+
+    <div class="card-body">
+
+        <p class="card-text text-center">
+            Shoes
+        </p>
+
+    </div>
+
+</div>
+
+        <div class="card"
+     style="width:15rem; cursor:pointer;"
+     data-bs-toggle="modal"
+     data-bs-target="#beautyModal">
+
+    <img src="https://static.vecteezy.com/system/resources/previews/029/784/874/large_2x/four-elegant-glass-perfume-bottles-on-a-gray-illuminated-background-photo.jpg"
+         class="card-img-top"
+         style="height:250px; object-fit:cover;">
+
+    <div class="card-body">
+
+        <p class="card-text text-center">
+            Beauty
+        </p>
+
+    </div>
+
+</div>
+        </div>
+        </div>
+        
+
+        
+
+    </div>
+
+    <div id="newarrivals" class="container py-5">
+
+    <h2 class=" ms-1" style="font-size:15px;">
+        New Arrivals
+    </h2>
+    <div class="d-flex gap-4">
+
+        <div class="card" style="width:40rem;">
+            <img src="https://i.pinimg.com/originals/b3/66/19/b36619c2a467bdff244eddc07e4f0b09.jpg"
+                 class="card-img-top"
+                 style="height:550px; object-fit:cover;">
+
+            <div class="card-body">
+                <p class="card-text text-center">
+                    Structured wool coat<br>
+                    $280
+                </p>
+            </div>
+        </div>
+
+        <div class="card" style="width:40rem;">
+            <img src="https://i5.walmartimages.com/seo/Mceream-Women-s-Ruched-Bodycon-Midi-Dresses-Spaghetti-Strap-Long-Slip-Satin-Silk-Midi-Dress-Backless-Evening-Party-Wedding-Guest-Cocktail-Dress-Beige_c2061062-085f-4047-9ab4-487c96d074ed.13c350b54a4b75f42bca201bebbebbf8.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF "
+                 class="card-img-top"
+                 style="height:550px; object-fit:cover;" >
+
+            <div class="card-body">
+                <p class="card-text text-center">
+                    Silk slip dress<br>
+                    $195
+                </p>
+            </div>
+        </div>
+        </div>
+    
+<div class="d-flex gap-4 ">
+        <div class="card" style="width:40rem;">
+            <img src="https://media.neimanmarcus.com/f_auto,q_auto:low,ar_4:5,c_fill,dpr_2.0,w_790/01/nm_4936317_100404_m"style="margin-top:40px;"
+                 class="card-img-top"
+                 style="height:550px; object-fit:cover;">
+
+            <div class="card-body">
+                <p class="card-text text-center">
+                    Racer Jackets<br>
+                    $450
+                </p>
+            </div>
+        </div>
+        
+
+        <div class="card" style="width: 40rem;">
+  <img src="https://brora.sirv.com/media/catalog/category/baby-knitwear-clothing-desktop-1.jpg" style="margin-top:40px;"class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text text-center">Knitted Wear<br> $280 <s style="font-size:12px;"> $320</s></p>
+  </div>
+</div>
+
+
+</div>
+    </div>
+
+
+<div class="bg-light py-5">
+
+    <div class="container text-center">
+
+        <h2 class="fw-bold mb-3">
+            The LUXE Journal
+        </h2>
+
+        <p class="text-muted mb-4">
+            Exclusive access to new arrivals and seasonal style guides.
+        </p>
+        <input type="email"
+               class="form-control mb-3"
+               placeholder="Email Address">
+        <button class="btn btn-primary w-100">
+            Join Now
+        </button>
+
+    </div>
+
+</div>
+</div>
+
+<footer style="background-color:#f8f8f8; border-top:1px solid #ddd; padding:40px 20px; margin-top:40px;">
+<div class="container">
+      <div class="row">
+      <div class="col-md-4 mb-4">
+                <h2 style="font-weight:bold;">
+                    LUXE
+                </h2>
+                <p style="color:gray; font-size:14px; line-height:24px;">
+                    Premium fashion collections for modern style and everyday comfort.
+                </p>
+            </div>
+            <div class="col-md-2 mb-4">
+                <h5>Quick Links</h5>
+<p><a href="#home" class="text-decoration-none text-dark">Home</a></p>
+<p><a href="#Categories"class="text-decoration-none text-dark">Categories</a></p>
+<p><a href="#newarrivals"class="text-decoration-none text-dark">New Arrivals</a></p>
+               
+            </div>
+            <div class="col-md-3 mb-4">
+                <h5>Customer Service</h5>
+
+    Home
+</a>
+                <p><a href="#" style="text-decoration:none; color:black;">FAQs</a></p>
+                <p><a href="#" style="text-decoration:none; color:black;">Shipping</a></p>
+                <p><a href="#" style="text-decoration:none; color:black;">Returns</a></p>
+                <p><a href="#" style="text-decoration:none; color:black;">Privacy Policy</a></p>
+            </div>
+            <div class="col-md-3 mb-4">
+                <h5>Contact</h5>
+
+                <p style="margin-bottom:8px;">support@luxe.com</p>
+                <p style="margin-bottom:8px;">+91 6235421919</p>
+                <p>Trivandrum, Kerala</p>
+            </div>
+
+        </div>
+
+        <hr>
+        <div class="d-flex justify-content-between flex-wrap">
+
+            <p style="font-size:14px; color:gray;">
+                © 2026 LUXE. All Rights Reserved.
+            </p>
+
+
+            <div>
+
+                <i class="bi bi-facebook me-3" style="font-size:20px;"></i>
+
+                <i class="bi bi-instagram me-3" style="font-size:20px;"></i>
+
+                <i class="bi bi-twitter-x" style="font-size:20px;"></i>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+<div class="modal fade" id="apparelModal" tabindex="-1">
+
+    <div class="modal-dialog modal-xl">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <h5 class="modal-title">
+                    Apparel Collection
+                </h5>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal">
+                </button>
+
+            </div>
+
+            <div class="modal-body">
+
+                <div class="row g-4">
+
+                   
+<div class="col-md-6">
+<div class="card h-100">
+<img src="https://resources.mandmdirect.com/Images/_default/c/r/3/cr30119_1_cloudzoom.jpg"
+class="card-img-top"
+style="height:300px; object-fit:cover;">
+
+<div class="card-body">
+
+    <small class="text-uppercase text-muted">
+        New Arrival
+</small>
+
+   <h5 class="mt-2">
+     Premium Men's collar T-shirt
+ </h5>
+
+   <p class="text-muted" style="font-size:14px;">
+    Crafted from soft cotton, this premium men's collar T-shirt offers a comfortable fit and timeless style for everyday wear.
+   </p>
+
+    <p>
+    ⭐⭐⭐⭐⭐
+   </p>
+
+  <p style="font-size:14px;">
+    Sizes: S • M • L
+    </p>
+
+   <div class="d-flex justify-content-between align-items-center">
+
+    <span class="fw-bold fs-5">
+      $280
+     </span>
+
+    <button class="btn luxo-btn">
+     Add to Cart
+     </button>
+
+     </div>
+
+    </div>
+  </div>
+
+   </div>
+
+                   
+
+  <div class="col-md-6">
+
+   <div class="card h-100">
+
+  <img src="https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_600,h_600/global/687093/01/mod01/fnd/IND/fmt/png/Men's-Slim-Fit-Polo-T-shirt"
+     class="card-img-top"
+      style="height:300px; object-fit:cover;">
+
+      <div class="card-body">
+
+      <small class="text-uppercase text-muted">
+       Trending
+         </small>
+
+     <h5 class="mt-2">
+      Men's Slim Fit Polo T-shirt
+      </h5>
+
+      <p class="text-muted" style="font-size:14px; line-height:24px;">
+      Step up your game with the Essentials Men's Polo T-shirt from PUMA with ribbed collar and a classic cat logo branding.
+       </p>
+
+       <div class="d-flex align-items-center mb-2">
+
+        <span class="me-2">
+        ⭐⭐⭐⭐☆
+       </span>
+
+  <small class="text-muted">
+    (98 Reviews)
+    </small>
+
+     </div>
+
+     <p style="font-size:14px;" class="mb-2">
+
+     <span class="fw-bold">
+       Sizes:
+      </span>
+
+     S • M • L
+
+     </p>
+
+                                <div class="d-flex justify-content-between align-items-center">
+
+                                    <div>
+
+                                        <span class="fw-bold fs-5">
+                                            $195
+                                        </span>
+
+                                        <s class="text-muted ms-2" style="font-size:14px;">
+                                            $240
+                                        </s>
+
+                                    </div>
+
+                                    <button class="btn luxo-btn">
+                                        Add to Cart
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    
+
+                    <div class="col-md-6">
+
+                        <div class="card h-100">
+
+                            <img src="https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_600,h_600/global/687109/81/mod01/fnd/IND/fmt/png/Women's-Polo-T-shirt"
+                                 class="card-img-top"
+                                 style="height:300px; object-fit:cover;">
+
+                            <div class="card-body">
+
+                                <small class="text-uppercase text-muted">
+                                    Best Seller
+                                </small>
+
+                                <h5 class="mt-2">
+                                    Women's Polo T-shirt
+                                </h5>
+
+                                <p class="text-muted" style="font-size:14px;">
+                                    Embrace effortless vibes with this relaxed fit tee.
+                                </p>
+
+                                <p>
+                                    ⭐⭐⭐⭐⭐
+                                </p>
+
+                                <p style="font-size:14px;">
+                                    Sizes: M • L • XL
+                                </p>
+
+                                <div class="d-flex justify-content-between align-items-center">
+
+                                    <div>
+
+                                        <span class="fw-bold fs-5">
+                                            $450
+                                        </span>
+
+                                        <s class="text-muted ms-2" style="font-size:14px;">
+                                            $520
+                                        </s>
+
+                                    </div>
+
+                                    <button class="btn luxo-btn">
+                                        Add to Cart
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                   
+
+                    <div class="col-md-6">
+
+                        <div class="card h-100">
+
+                            <img src="https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_750,h_750/global/682456/01/mod01/fnd/IND/fmt/png/Small-No.-1-Logo-Comfort-Women's-High-Waist-Sweatpants"
+                                 class="card-img-top"
+                                 style="height:300px; object-fit:cover;">
+
+                            <div class="card-body">
+
+                                <small class="text-uppercase text-muted">
+                                    Wadrobe Essential
+                                </small>
+
+                                <h5 class="mt-2">
+                                    Woven pants
+                                </h5>
+
+                                <p class="text-muted" style="font-size:14px;">
+                                    WARDROBE Essentials Women's Woven Pants with a relaxed fit and elasticated waistband for all-day comfort.
+                                </p>
+
+                                <p>
+                                    ⭐⭐⭐⭐☆
+                                </p>
+
+                                <p style="font-size:14px;">
+                                    Sizes: S • M • L
+                                </p>
+
+                                <div class="d-flex justify-content-between align-items-center">
+
+                                    <div>
+
+                                        <span class="fw-bold fs-5">
+                                            $280
+                                        </span>
+
+                                        <s class="text-muted ms-2" style="font-size:14px;">
+                                            $320
+                                        </s>
+
+                                    </div>
+
+                                    <button class="btn luxo-btn">
+                                        Add to Cart
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<div class="modal fade" id="fashionModal" tabindex="-1">
+
+    <div class="modal-dialog modal-xl">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <h5 class="modal-title">
+                    Accessories Collection
+                </h5>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal">
+                </button>
+
+            </div>
+
+            <div class="modal-body">
+
+                <div class="row g-4">
+
+                    
+
+                    <div class="col-md-6">
+
+                        <div class="card h-100">
+
+                            <img src="https://i.pinimg.com/originals/d0/75/e7/d075e75385da0999a948a7d3d70aac7c.jpg"
+                                 class="card-img-top"
+                                 style="height :300px; object-fit:cover;">
+
+                            <div class="card-body">
+
+                                <small class="text-uppercase text-muted">
+                                    Trending
+                                </small>
+
+                                <h5 class="mt-2">
+                                    Cateye sunglasses
+                                </h5>
+
+                                <p class="text-muted" style="font-size:14px;">
+                                     Cateye sunglasses with an acetate frame. Polarised lenses. Case included
+                                </p>
+
+                                <p>
+                                    ⭐⭐⭐⭐⭐
+                                </p>
+
+                                <p style="font-size:14px;">
+                                    Sizes: XS • S • M • L
+                                </p>
+
+                                <div class="d-flex justify-content-between align-items-center">
+
+                                    <div>
+
+                                        <span class="fw-bold fs-5">
+                                            $350
+                                        </span>
+
+                                        <s class="text-muted ms-2" style="font-size:14px;">
+                                            $420
+                                        </s>
+
+                                    </div>
+
+                                    <button class="btn luxo-btn">
+                                        Add to Cart
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                   
+
+                    <div class="col-md-6">
+
+                        <div class="card h-100">
+
+                            <img src="https://static.zara.net/assets/public/a9cd/b871/4a8349d6bcd5/22da921cea56/00653065620-e1/00653065620-e1.jpg?ts=1774014420936&w=584"
+                                 class="card-img-top"
+                                 style="height:300px; object-fit:cover;">
+
+                            <div class="card-body">
+
+                                <small class="text-uppercase text-muted">
+                                    New Arrival
+                                </small>
+
+                                <h5 class="mt-2">
+                                    PLAIN TWILL CAP
+                                </h5>
+
+                                <p class="text-muted" style="font-size:14px;">
+                                    Peak cap made from 100% cotton yarn. Washed effect fabric. Adjustable fastening at the back
+                                </p>
+
+                                <p>
+                                    ⭐⭐⭐⭐☆
+                                </p>
+
+                                <p style="font-size:14px;">
+                                    Sizes: S • M • L
+                                </p>
+
+                                <div class="d-flex justify-content-between align-items-center">
+
+                                    <div>
+
+                                        <span class="fw-bold fs-5">
+                                            $260
+                                        </span>
+
+                                        <s class="text-muted ms-2" style="font-size:14px;">
+                                            $300
+                                        </s>
+
+                                    </div>
+
+                                    <button class="btn luxo-btn">
+                                        Add to Cart
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    
+
+                    <div class="col-md-6">
+
+                        <div class="card h-100">
+
+                            <img src="https://m.media-amazon.com/images/S/aplus-media-library-service-media/ade9feda-39f1-4db8-b3b3-01693975812d.__CR0,0,800,600_PT0_SX800_V1___.jpg"
+                                 class="card-img-top"
+                                 style="height:300px; object-fit:cover;">
+
+                            <div class="card-body">
+
+                                <small class="text-uppercase text-muted">
+                                    Premium
+                                </small>
+
+                                <h5 class="mt-2">
+                                    Premium Leather Watch
+                                </h5>
+
+                                <p class="text-muted" style="font-size:14px;">
+                                    BENYAR Luxury Business Casual Party-Wear Leather Chronograph Date Display Watch for Men
+                                </p>
+
+                                <p>
+                                    ⭐⭐⭐⭐⭐
+                                </p>
+
+                                <p style="font-size:14px;">
+                                    Sizes: XS • S • M
+                                </p>
+
+                                <div class="d-flex justify-content-between align-items-center">
+
+                                    <div>
+
+                                        <span class="fw-bold fs-5">
+                                            $210
+                                        </span>
+
+                                        <s class="text-muted ms-2" style="font-size:14px;">
+                                            $260
+                                        </s>
+
+                                    </div>
+
+                                    <button class="btn luxo-btn">
+                                        Add to Cart
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    
+
+                    <div class="col-md-6">
+
+                        <div class="card h-100">
+
+                            <img src="https://www.bringitonline.in/uploads/2/2/4/5/22456530/female-handbag-laying-photoshoot-bags-photography-bags-photography-ideas-bag-photoshoot-poses-bag-product-photography-bags-photoshoot-ladies-bag-images-bringitonline_orig.jpg"
+                                 class="card-img-top"
+                                 style="height:300px; object-fit:cover;">
+
+                            <div class="card-body">
+
+                                <small class="text-uppercase text-muted">
+                                    Best Seller
+                                </small>
+
+                                <h5 class="mt-2">
+                                    Fashion  Style
+                                </h5>
+
+                                <p class="text-muted" style="font-size:14px;">
+                                    EXOTIC Premium® Elegance Texture Charm Shoulder Bag | Bag For Women | love For Travel | Aesthetic Bag
+                                </p>
+
+                                <p>
+                                    ⭐⭐⭐⭐☆
+                                </p>
+
+                                <p style="font-size:14px;">
+                                    Sizes: M • L • XL
+                                </p>
+
+                                <div class="d-flex justify-content-between align-items-center">
+
+                                    <div>
+
+                                        <span class="fw-bold fs-5">
+                                            $320
+                                        </span>
+
+                                        <s class="text-muted ms-2" style="font-size:14px;">
+                                            $390
+                                        </s>
+
+                                    </div>
+
+                                    <button class="btn luxo-btn">
+                                        Add to Cart
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+</div>
+<div class="modal fade" id="shoesModal" tabindex="-1">
+
+    <div class="modal-dialog modal-xl">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <h5 class="modal-title">
+                    Shoes Collection
+                </h5>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal">
+                </button>
+
+            </div>
+
+            <div class="modal-body">
+
+                <div class="row g-4">
+
+                    <div class="col-md-6">
+
+                        <div class="card h-100">
+
+                            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1200&auto=format&fit=crop"
+                                 class="card-img-top"
+                                 style="height:300px; object-fit:cover;">
+
+                            <div class="card-body">
+
+                                <small class="text-uppercase text-muted">
+                                    Sports Collection
+                                </small>
+
+                                <h5 class="mt-2">
+                                    Running Sneakers
+                                </h5>
+
+                                <p class="text-muted" style="font-size:14px;">
+                                    Lightweight running sneakers designed for everyday comfort.
+                                </p>
+
+                                <p>⭐⭐⭐⭐⭐</p>
+
+                                <p style="font-size:14px;">
+                                    Sizes: 7 • 8 • 9 • 10
+                                </p>
+
+                                <div class="d-flex justify-content-between align-items-center">
+
+                                    <span class="fw-bold fs-5">
+                                        $180
+                                    </span>
+
+                                    <button class="btn luxo-btn">
+                                        Add to Cart
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <div class="card h-100">
+
+                            <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?q=80&w=1200&auto=format&fit=crop"
+                                 class="card-img-top"
+                                 style="height:300px; object-fit:cover;">
+
+                            <div class="card-body">
+
+                                <small class="text-uppercase text-muted">
+                                    Trending
+                                </small>
+
+                                <h5 class="mt-2">
+                                    Casual Sneakers
+                                </h5>
+
+                                <p class="text-muted" style="font-size:14px;">
+                                    Premium casual sneakers for modern street fashion.
+                                </p>
+
+                                <p>⭐⭐⭐⭐☆</p>
+
+                                <p style="font-size:14px;">
+                                    Sizes: 6 • 7 • 8 • 9
+                                </p>
+
+                                <div class="d-flex justify-content-between align-items-center">
+
+                                    <span class="fw-bold fs-5">
+                                        $220
+                                    </span>
+
+                                    <button class="btn luxo-btn">
+                                        Add to Cart
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+                    <div class="col-md-6">
+
+                        <div class="card h-100">
+
+                            <img src="https://www.basketball-evolution.com/wp-content/uploads/2022/12/JA-Morant-shoe-1536x1073.jpg"
+                                 class="card-img-top"
+                                 style="height:300px; object-fit:cover;">
+
+                            <div class="card-body">
+
+                                <small class="text-uppercase text-muted">
+                                    Sports Collection
+                                </small>
+
+                                <h5 class="mt-2">
+                                    Basketball Sneakers
+                                </h5>
+
+                                <p class="text-muted" style="font-size:14px;">
+                                    Ja Morant signature basketball sneakers for on-court performance and style.
+                                </p>
+
+                                <p>⭐⭐⭐⭐☆</p>
+
+                                <p style="font-size:14px;">
+                                    Sizes: 6 • 7 • 8 • 9
+                                </p>
+
+                                <div class="d-flex justify-content-between align-items-center">
+
+                                    <span class="fw-bold fs-5">
+                                        $220
+                                    </span>
+
+                                    <button class="btn luxo-btn">
+                                        Add to Cart
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+                    <div class="col-md-6">
+
+                        <div class="card h-100">
+
+                            <img src="https://i.pinimg.com/originals/39/af/f2/39aff2691751ea79a501956858e0775c.jpg"
+                                 class="card-img-top"
+                                 style="height:300px; object-fit:cover;">
+
+                            <div class="card-body">
+
+                                <small class="text-uppercase text-muted">
+                                    Trending
+                                </small>
+
+                                <h5 class="mt-2">
+                                    Formal Shoes
+                                </h5>
+
+                                <p class="text-muted" style="font-size:14px;">
+                                    Elegant formal shoes for any occasion.
+                                </p>
+
+                                <p>⭐⭐⭐⭐☆</p>
+
+                                <p style="font-size:14px;">
+                                    Sizes: 6 • 7 • 8 • 9
+                                </p>
+
+                                <div class="d-flex justify-content-between align-items-center">
+
+                                    <span class="fw-bold fs-5">
+                                        $220
+                                    </span>
+
+                                    <button class="btn luxo-btn">
+                                        Add to Cart
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+<div class="modal fade" id="beautyModal" tabindex="-1">
+
+    <div class="modal-dialog modal-xl">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <h5 class="modal-title">
+                    Beauty Collection
+                </h5>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal">
+                </button>
+
+            </div>
+
+            <div class="modal-body">
+
+                <div class="row g-4">
+
+                    <div class="col-md-6">
+
+                        <div class="card h-100">
+
+                            <img src="https://static.vecteezy.com/system/resources/thumbnails/029/212/820/small_2x/luxurious-floral-scent-fragrance-bottle-and-pink-flowers-perfume-commercial-in-flower-garden-bespoke-perfumery-and-beauty-product-sale-generative-ai-photo.jpg"
+                                 class="card-img-top"
+                                 style="height:300px; object-fit:cover;">
+
+                            <div class="card-body">
+
+                                <small class="text-uppercase text-muted">
+                                    Luxury Fragrance
+                                </small>
+
+                                <h5 class="mt-2">
+                                    Signature Perfume
+                                </h5>
+
+                                <p class="text-muted" style="font-size:14px;">
+                                    Elegant premium fragrance with long-lasting freshness.
+                                </p>
+
+                                <p>⭐⭐⭐⭐⭐</p>
+
+                                <div class="d-flex justify-content-between align-items-center">
+
+                                    <span class="fw-bold fs-5">
+                                        $140
+                                    </span>
+
+                                    <button class="btn luxo-btn">
+                                        Add to Cart
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <div class="card h-100">
+
+                            <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=1200&auto=format&fit=crop"
+                                 class="card-img-top"
+                                 style="height:300px; object-fit:cover;">
+
+                            <div class="card-body">
+
+                                <small class="text-uppercase text-muted">
+                                    Make up
+                                </small>
+
+                                <h5 class="mt-2">
+                                    Beauty Essentials
+                                </h5>
+
+                                <p class="text-muted" style="font-size:14px;">
+                                    Premium makeup essentials for radiant healthy skin.
+                                </p>
+
+                                <p>⭐⭐⭐⭐☆</p>
+
+                                <div class="d-flex justify-content-between align-items-center">
+
+                                    <span class="fw-bold fs-5">
+                                        $95
+                                    </span>
+
+                                    <button class="btn luxo-btn">
+                                        Add to Cart
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+                    <div class="col-md-6">
+
+                        <div class="card h-100">
+
+                            <img src="https://theindustry.beauty/wp-content/uploads/2023/12/Rare-Beauty-1536x864.jpg"
+                                 class="card-img-top"
+                                 style="height:300px; object-fit:cover;">
+
+                            <div class="card-body">
+
+                                <small class="text-uppercase text-muted">
+                                    Body Care
+                                </small>
+
+                                <h5 class="mt-2">
+                                    Beauty Essentials
+                                </h5>
+
+                                <p class="text-muted" style="font-size:14px;">
+                                   Rare Beauty Body Lotion is a luxurious and nourishing formula designed to hydrate and soften the skin, leaving it feeling silky smooth and delicately scented.
+                                </p>
+
+                                <p>⭐⭐⭐⭐☆</p>
+
+                                <div class="d-flex justify-content-between align-items-center">
+
+                                    <span class="fw-bold fs-5">
+                                        $105
+                                    </span>
+
+                                    <button class="btn luxo-btn">
+                                        Add to Cart
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+                    <div class="col-md-6">
+
+                        <div class="card h-100">
+
+                            <img src="https://i.pinimg.com/originals/e6/47/79/e6477991491fc788468e44d16f845172.jpg"
+                                 class="card-img-top"
+                                 style="height:300px; object-fit:cover;">
+
+                            <div class="card-body">
+
+                                <small class="text-uppercase text-muted">
+                                    Lip Care
+                                </small>
+
+                                <h5 class="mt-2">
+                                    Lip Essentials
+                                </h5>
+
+                                <p class="text-muted" style="font-size:14px;">
+                                    Broadway lipgloss collection is a range of vibrant and glossy lip products designed to add a pop of color and shine to your lips, perfect for creating bold and glamorous looks.
+                                </p>
+
+                                <p>⭐⭐⭐⭐☆</p>
+
+                                <div class="d-flex justify-content-between align-items-center">
+
+                                    <span class="fw-bold fs-5">
+                                        $55
+                                    </span>
+
+                                    <button class="btn luxo-btn">
+                                        Add to Cart
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+</html>
